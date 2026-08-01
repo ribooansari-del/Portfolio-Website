@@ -1,0 +1,27 @@
+- git init
+
+- [10 COMMITS]
+1. git add index.html
+git commit -m "Initial Portfolio HomePage Structure"
+2. git add css/style.css
+git commit -m "Styling & Layout for Portfolio Website"
+3. git add js/script.js
+git commit -m "Interactive Website Functionality"
+4. git add images/areeba.jpeg
+git commit -m "Profile Image Assets"
+5. git add images/about.jpg
+git commit -m "Additional Portfolio Section Image"
+6. git add screenshot/home.JPG
+git commit -m "Portfolio HomePage Screenshot"
+7. git add resume/areeba-resume.pdf
+git commit -m "Downloadable Resume File"
+8. git add gitCommands.txt
+git commit -m "Git Commands Used"
+9. git add hello.php
+git commit -m "PHP Connectivity Test File"
+10. git add README.md
+git commit -m "Project Documentation"
+
+- git remote add origin https://github.com/ribooansari-del/Portfolio-Website.git
+- git branch -M main
+- git push -u origin main
